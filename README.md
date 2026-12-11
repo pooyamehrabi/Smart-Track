@@ -6,7 +6,7 @@ The project demonstrates frontend development skills through a structured and re
 
 🌐 Live Demo
 
-View Live Website
+[View Live Website](https://pooyamehrabi.github.io/Smart-Track/)
 
 ✨ Features
 
@@ -50,4 +50,4 @@ It is a user interface project and does not currently represent a complete produ
 Pooya Mehrabi
 
 * GitHub: pooyamehrabi
-* LinkedIn: Pooya Mehrabi
+* LinkedIn: [Pooya Mehrabi](https://www.linkedin.com/in/pooya-mehrabi)
